@@ -1,0 +1,9 @@
+{
+  "name": "hairbrush-3-em-1-clone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static mirror of the published Lovable HairBrush preview.",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
