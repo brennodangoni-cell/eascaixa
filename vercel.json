@@ -1,0 +1,40 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/termos-uso",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/trocas-devolucoes",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/sobre",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/rastreio",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/politica-privacidade",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/politica-entrega",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/faq",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/contato",
+      "destination": "/index.html"
+    }
+  ]
+}

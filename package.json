@@ -4,6 +4,7 @@
   "private": true,
   "description": "Static mirror of the published Lovable HairBrush preview.",
   "scripts": {
+    "build": "node build.js",
     "start": "node server.js"
   }
 }
